@@ -14,7 +14,9 @@ Também dá para usar no navegador (Chrome/Edge) e no celular, sem instalar nada
 
 ## O que há de novo
 
-**2.55.0 · 2026-09-08 — Estilo do documento.** Painel 🎨 (papel A5/A4/16×23/14×21 e margem; fonte, tamanho, cor e alinhamento do texto, do título do capítulo e dos subtítulos) com prévia viva. O que você vê na leitura do Manuscrito é exatamente o que sai no PDF, no DOCX e no ePub. Abre do Manuscrito e do Exportar.
+**2.61.1 · 2026-09-08 — Timeline fluida com Pool de Cenas, e a mesa em todo o app.** Mover cena responde na hora, com linha indicando onde cai; colunas também se movem com indicador e rolagem automática na borda; criar é de cima para baixo. **Pool de Cenas** (cena sem lugar não conta no livro), "Transformar em cena" no card do Editor, card com toda a Bíblia. Arrastar da Biblioteca voltou a funcionar. A mesa texturizada virou a superfície do app inteiro e os painéis de cenas flutuam sem empurrar o texto.
+
+**2.55.0 — Estilo do documento.** Painel 🎨 (papel A5/A4/16×23/14×21 e margem; fonte, tamanho, cor e alinhamento do texto, do título do capítulo e dos subtítulos) com prévia viva. O que você vê na leitura do Manuscrito é exatamente o que sai no PDF, no DOCX e no ePub. Abre do Manuscrito e do Exportar.
 
 **2.54.0 — Manuscrito com mesa, papel e navegação flutuante.** Sumário e Cenas em painéis flutuantes na leitura; clicar numa cena rola até o ponto exato do texto.
 
