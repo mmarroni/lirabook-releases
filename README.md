@@ -6,8 +6,28 @@ Este repositório publica os **instaladores oficiais** do [Lirabook](https://lir
 
 ➡️ **[Última versão para macOS (Intel + Apple Silicon)](https://github.com/mmarroni/lirabook-releases/releases/latest)**
 
-O app ainda não é notarizado pela Apple: no primeiro uso, clique com o botão direito no `Lirabook.app` → **Abrir**. O passo a passo completo acompanha cada release (`COMO-INSTALAR.txt`).
+Link direto, sempre para a versão mais nova: [`Lirabook-macOS-universal.dmg`](https://github.com/mmarroni/lirabook-releases/releases/latest/download/Lirabook-macOS-universal.dmg)
+
+O app ainda não é notarizado pela Apple: no primeiro uso, clique com o botão direito no `Lirabook.app` → **Abrir**. O passo a passo completo acompanha cada release (`COMO-INSTALAR.txt`). Para atualizar, arraste o novo Lirabook para Aplicativos por cima do atual — seus arquivos não são tocados (o livro vive na sua pasta, não dentro do app).
+
+Também dá para usar no navegador (Chrome/Edge) e no celular, sem instalar nada: **<https://lirabook.vercel.app/app/>**.
+
+## O que há de novo
+
+**2.55.0 · 2026-09-08 — Estilo do documento.** Painel 🎨 (papel A5/A4/16×23/14×21 e margem; fonte, tamanho, cor e alinhamento do texto, do título do capítulo e dos subtítulos) com prévia viva. O que você vê na leitura do Manuscrito é exatamente o que sai no PDF, no DOCX e no ePub. Abre do Manuscrito e do Exportar.
+
+**2.54.0 — Manuscrito com mesa, papel e navegação flutuante.** Sumário e Cenas em painéis flutuantes na leitura; clicar numa cena rola até o ponto exato do texto.
+
+**2.53.x — Prévia do wikilink.** Na leitura, clicar num `[[link]]` abre um modal com o texto daquela ficha/entrada e o botão "Ir e editar"; links dentro da prévia encadeiam.
+
+**2.52.0 — Papel sobre a mesa.** Editor com folha centralizada sobre a mesa texturizada, barras alinhadas, wikilinks discretos, coluna de cenas com cabeçalho e botão ☰ Cenas.
+
+**2.51.0 — Fim do aviso de conflito que travava a escrita.** Gravações serializadas; num conflito real a versão aberta vence e a outra vai para o histórico; aviso flutuante que some sozinho.
+
+**2.50.x — Timeline e RPG.** Timeline volta a carregar no app nativo; marcos de manuscrito no RPG (1k/10k/25k/50k palavras).
+
+Histórico completo em cada [release](https://github.com/mmarroni/lirabook-releases/releases).
 
 ## Beta fechado
 
-O Lirabook está em beta com acesso controlado: o app pede, no primeiro uso, o e-mail cadastrado e aprovado. Quer participar? Cadastre-se no site.
+O Lirabook está em beta com acesso controlado: o app pede, no primeiro uso, o e-mail cadastrado e aprovado. Quer participar? Cadastre-se no site. Encontrou um incômodo? Use o 🚩 dentro do app — ele vira uma issue em [lirabook-feedback](https://github.com/mmarroni/lirabook-feedback/issues).
