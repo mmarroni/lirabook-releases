@@ -14,6 +14,10 @@ Também dá para usar no navegador (Chrome/Edge) e no celular, sem instalar nada
 
 ## O que há de novo
 
+**2.65.0 · 2026-09-12 — Fundação das Skins.** Sem mudança visual: 288 cores fixas viraram tokens, então uma futura Skin poderá trocar a paleta inteira. Inclui a **2.64.1**: corretor ortográfico ligado por padrão nos três editores, **Shift+Enter** = quebra de linha (Enter = parágrafo) e criar projeto sempre escolhendo a Skin — também no Dropbox e no celular.
+
+**2.63.0 · 2026-09-10 — Nuvem sem espera.** Sincronização por delta ao voltar ao app; política de privacidade visível (2.62.0); erro do Dropbox explicado em vez de silêncio (2.61.3).
+
 **2.61.2 · 2026-09-08 — Leitura do Manuscrito redonda.** O texto inteiro segue a tipografia escolhida no estilo do documento (antes, trechos depois de uma âncora de cena saíam na fonte da interface); **Enter = parágrafo** na leitura e na exportação, então o espaço entre parágrafos passa a valer; o painel de Estilo não fecha mais sozinho ao ajustar sliders no app do macOS.
 
 **2.61.1 · 2026-09-08 — Timeline fluida com Pool de Cenas, e a mesa em todo o app.** Mover cena responde na hora, com linha indicando onde cai; colunas também se movem com indicador e rolagem automática na borda; criar é de cima para baixo. **Pool de Cenas** (cena sem lugar não conta no livro), "Transformar em cena" no card do Editor, card com toda a Bíblia. Arrastar da Biblioteca voltou a funcionar. A mesa texturizada virou a superfície do app inteiro e os painéis de cenas flutuam sem empurrar o texto.
