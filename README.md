@@ -14,6 +14,8 @@ Também dá para usar no navegador (Chrome/Edge) e no celular, sem instalar nada
 
 ## O que há de novo
 
+**2.66.0 · 2026-09-12 — Skin "Anotações": o Lirabook como caderno e planner.** Ao criar um projeto, a primeira Skin é **Anotações** (recomendada para começar): um clique e o projeto nasce. São as mesmas abas, com outros nomes — na Timeline, **Cadernos** e **Notas** (o projeto começa com "Caderno 1"); a aba Manuscrito vira **Cadernos** e mostra o conteúdo de cada um; a Biblioteca tem Anotações, Ideias, Pessoas, Projetos, Referências, Lugares e Reuniões. Exporta DOCX, PDF e ePub com a tipografia de Livros. O tour da beta e o guia **Comece aqui** (novo botão **?** na barra) falam na língua da sua Skin. Livros e Acadêmico/ABNT seguem como eram.
+
 **2.65.0 · 2026-09-12 — Fundação das Skins.** Sem mudança visual: 288 cores fixas viraram tokens, então uma futura Skin poderá trocar a paleta inteira. Inclui a **2.64.1**: corretor ortográfico ligado por padrão nos três editores, **Shift+Enter** = quebra de linha (Enter = parágrafo) e criar projeto sempre escolhendo a Skin — também no Dropbox e no celular.
 
 **2.63.0 · 2026-09-10 — Nuvem sem espera.** Sincronização por delta ao voltar ao app; política de privacidade visível (2.62.0); erro do Dropbox explicado em vez de silêncio (2.61.3).
